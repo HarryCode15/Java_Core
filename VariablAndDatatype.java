@@ -27,9 +27,14 @@ public class VariablAndDatatype {
 
     int x = 3;
     int y = 4;
+    int n = 10;
 
-    int z = x++ + ++y + --x;
+    // int z = x++ + ++y + --x;
+    int z = n++ + n++ + ++n;
+
     System.out.println(z);
+    System.out.println(n);
+
 
     }
 }
