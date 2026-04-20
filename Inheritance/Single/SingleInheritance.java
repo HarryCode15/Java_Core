@@ -1,15 +1,4 @@
-public class SingleInheritance {
-
-    public static void main(String[] args) {
-        SavingAccount sacc1 = new SavingAccount();
-        sacc1.accountHolderName = "Harry";
-        sacc1.balance = 20_0000;
-        sacc1.intrestRate = 5.2;
-        sacc1.deposit(3000);
-        sacc1.applyIntrest();
-    }
-}
-// Base Class
+// Base Class aka paarent class
 
 class Account {
 
@@ -22,7 +11,7 @@ class Account {
     }
 }
 
-// Derived Class
+// Derived Class aka child class
 class SavingAccount extends Account {
 
     double intrestRate;
@@ -31,6 +20,18 @@ class SavingAccount extends Account {
         double intrest = (balance * intrestRate) / 100;
         balance += intrest;
         System.err.println("Balance form Derived class : "+balance);
+    }
+}
+
+public class SingleInheritance {
+
+    public static void main(String[] args) {
+        SavingAccount sacc1 = new SavingAccount();
+        sacc1.accountHolderName = "Harry";
+        sacc1.balance = 20_0000;
+        sacc1.intrestRate = 5.2;
+        sacc1.deposit(3000);
+        sacc1.applyIntrest();
     }
 }
 
