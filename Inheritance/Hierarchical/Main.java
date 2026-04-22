@@ -55,7 +55,7 @@ class PremiumSavingAccount extends SavingAccount{
     }
 }
 
-// Hier
+// Hierarchical
 class CurrentAccount extends Account{
     double overDraftLimit;
     void withdraw(double amount){
