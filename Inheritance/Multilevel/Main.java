@@ -1,3 +1,5 @@
+// Here there are multiple DERIVED classes but one Main parent at the top. 
+// These classes inherit the propertieds of their BASE class in a ladder format. par1 -> child1[par2] -> child2[par2] -> child3[last child].
 
 // Base Class aka paarent class
 

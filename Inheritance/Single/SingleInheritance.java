@@ -1,5 +1,6 @@
-// Base Class aka paarent class
+// Here Simply the DERIVED class inherits the properties of the BASE class, those can be accessed by creating the object of the DERIVED class.
 
+// Base Class aka parent class
 class Account {
 
     String accountHolderName;
