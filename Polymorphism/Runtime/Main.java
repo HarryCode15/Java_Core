@@ -1,3 +1,7 @@
+// Here we use Method overidding.
+// The methods are initialized in the parent class, but are defined in the child class as per the logic / need.
+// Here we create object of derived class using the reference of the base class. 
+// And to access the elements of the derived class we cna pass reference of it to the existing object created.
 
 public class Main {
 
