@@ -1,4 +1,6 @@
-public class MultiThreadingThreadClassExample{
+
+public class MultiThreadingThreadClassExample {
+
     public static void main(String[] args) {
         MyThread t1 = new MyThread();
         t1.start(); // starts new thread
@@ -15,12 +17,14 @@ public class MultiThreadingThreadClassExample{
     }
 }
 
-class MyThread extends Thread{
-    public void run(){
+class MyThread extends Thread {
+
+    public void run() {
         System.out.println(Thread.currentThread().getName());
         System.out.println("Thread is running...");
     }
-    public void sysCheck(){
+
+    public void sysCheck() {
         System.out.println(Thread.currentThread().getName());
         System.out.println("All current thread systems are up...");
     }
